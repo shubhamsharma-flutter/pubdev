@@ -1,0 +1,26 @@
+name: adaptive_scaffold_plus
+description: >
+  A community-maintained, production-ready replacement for the discontinued
+  flutter_adaptive_scaffold. Automatically adapts navigation and layout
+  (BottomNavigationBar → NavigationRail → NavigationDrawer) based on screen
+  size following Material 3 guidelines. Supports custom breakpoints, Dart 3,
+  and Flutter 3.x+.
+version: 1.0.0
+homepage: https://github.com/yourusername/adaptive_scaffold_plus
+repository: https://github.com/yourusername/adaptive_scaffold_plus
+issue_tracker: https://github.com/yourusername/adaptive_scaffold_plus/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
