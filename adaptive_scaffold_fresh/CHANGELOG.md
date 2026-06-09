@@ -1,14 +1,21 @@
 # Changelog
 
+All notable changes to this project will be documented in this file.
+
+## 1.0.2
+
+- Fixed repository URL in `pubspec.yaml`
+- Updated package description to meet pub.dev length requirements
+- Minor documentation improvements
+
+## 1.0.1
+
+- Bug fixes and stability improvements
+
 ## 1.0.0
 
-* Initial release — community-maintained replacement for the discontinued `flutter_adaptive_scaffold`.
-* `AdaptiveScaffoldPlus` — high-level widget with auto-switching navigation.
-* `AdaptiveLayout` — low-level layout widget with named slots.
-* `SlotLayout` — breakpoint-aware slot widget with animated transitions.
-* `AdaptiveDestination` — unified destination model for all nav types.
-* `AdaptiveBreakpoints` — custom breakpoint configuration.
-* `Breakpoints` — static helpers (`isSmall`, `isMedium`, `isLarge`).
-* Full Material 3 support.
-* Dart 3 + Flutter 3.10+ compatible.
-* 100% drop-in compatible with `flutter_adaptive_scaffold` patterns.
+- Initial release
+- Adaptive navigation: BottomNavigationBar → NavigationRail → NavigationDrawer
+- Material 3 guidelines support
+- Custom breakpoints
+- Dart 3 and Flutter 3.x+ compatibility
