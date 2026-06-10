@@ -2,7 +2,7 @@ name: adaptive_scaffold_plus
 description: >-
   A production-ready replacement for flutter_adaptive_scaffold. Adapts navigation
   (BottomNavigationBar, NavigationRail, Drawer) per Material 3 guidelines.
-version: 1.0.4
+version: 1.0.5
 homepage: https://github.com/shubhamsharma-flutter/adaptive_scaffold_plus-
 repository: https://github.com/shubhamsharma-flutter/adaptive_scaffold_plus-
 issue_tracker: https://github.com/shubhamsharma-flutter/adaptive_scaffold_plus-/issues
